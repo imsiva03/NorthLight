@@ -8,6 +8,7 @@ const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function validate(data: FormData): Errors {
   const errors: Errors = {};
+  
   if (!String(data.get("name")).trim()) errors.name = "Enter your name.";
   if (!emailPattern.test(String(data.get("email")).trim())) errors.email = "Enter a valid email address, like name@example.com.";
   if (String(data.get("message")).trim().length < 10) errors.message = "Tell us a little more (at least 10 characters).";
