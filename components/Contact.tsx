@@ -18,10 +18,10 @@ function validate(data: FormData): Errors {
 const field = "mt-1.5 w-full rounded-xl border bg-card px-4 py-3 outline-none transition-colors focus:border-cobalt";
 
 export default function Contact() {
+
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
-
-  
+ 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
