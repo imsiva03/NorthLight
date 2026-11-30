@@ -40,7 +40,7 @@ export default function Contact() {
       <div className="grid gap-12 lg:grid-cols-2">
         <SectionHeading id="contact-title" title="Tell us about your project" intro="Share a few details and we will reply within two working days." />
 
-        <form onSubmit={onSubmit} noValidate className="space-y-5">
+        <form onSubmit= {onSubmit} noValidate className="space-y-5">
           {status === "sent" && (
             <p role="status" className="rounded-xl bg-signal px-4 py-3 font-medium text-ink">
               Message sent. We will be in touch soon.
