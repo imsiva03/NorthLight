@@ -33,6 +33,7 @@ export default function Contact() {
     await new Promise((r) => setTimeout(r, 800));
     form.reset();
     setStatus("sent");
+    
   }
 
   return (
