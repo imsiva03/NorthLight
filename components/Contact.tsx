@@ -32,8 +32,7 @@ export default function Contact() {
     // Demo only: swap this delay for a fetch() to your API route or email service.
     await new Promise((r) => setTimeout(r, 800));
     form.reset();
-    setStatus("sent");
-    
+    setStatus("sent"); 
   }
 
   return (
