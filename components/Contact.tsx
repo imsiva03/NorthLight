@@ -34,9 +34,8 @@ export default function Contact() {
     form.reset();
     setStatus("sent"); 
   }
+return (
 
-  return (
-    
     <section id="contact" aria-labelledby="contact-title" className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
       <div className="grid gap-12 lg:grid-cols-2">
         <SectionHeading id="contact-title" title="Tell us about your project" intro="Share a few details and we will reply within two working days." />
