@@ -75,6 +75,5 @@ return (
         </form>
       </div>
     </section>
-    ,,
   );
 }
